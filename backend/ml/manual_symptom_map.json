@@ -1,0 +1,869 @@
+{
+  "abdominal_pain": [
+    "stomach hurts",
+    "abdominal ache",
+    "abdominal pain",
+    "abdominal cramps",
+    "abdominal discomfort",
+    "belly ache",
+    "belly pain",
+    "gut pain",
+    "lower belly hurts",
+    "stomach ache",
+    "stomach pain",
+    "stomach hurts"
+  ],
+  "abnormal_menstruation": [
+    "abnormal menstrual cycle",
+    "abnormal menstruation",
+    "abnormal periods",
+    "heavy menstrual bleeding",
+    "heavy periods",
+    "irregular periods",
+    "menstrual irregularities"
+  ],
+  "acute_liver_failure": [
+    "acute hepatic failure",
+    "acute liver injury",
+    "rapid liver dysfunction",
+    "sudden liver failure"
+  ],
+  "acidity": [
+    "acidity",
+    "acidic stomach",
+    "acid reflux",
+    "heartburn",
+    "sour stomach"
+  ],
+  "altered_sensorium": [
+    "altered sensorium",
+    "altered consciousness",
+    "altered mental state",
+    "confusion",
+    "disoriented",
+    "disorientation"
+  ],
+  "anxiety": [
+    "anxiety",
+    "anxiousness",
+    "feeling anxious",
+    "anxious",
+    "nervousness",
+    "restlessness"
+  ],
+  "back_pain": [
+    "backache",
+    "back discomfort",
+    "back pain",
+    "lower back pain",
+    "spinal pain",
+    "upper back discomfort"
+  ],
+  "blackheads": [
+    "blackheads",
+    "clogged pores",
+    "open comedones",
+    "facial black spots",
+    "acne blackheads",
+    "skin blemishes"
+  ],
+  "blister": [
+    "blister",
+    "blistering",
+    "fluid-filled bump",
+    "raised blister",
+    "skin blister"
+  ],
+  "blood_in_sputum": [
+    "blood in cough",
+    "blood-stained sputum",
+    "bloody mucus",
+    "blood in sputum",
+    "bloody phlegm",
+    "coughing up blood",
+    "hemoptysis"
+  ],
+  "bloody_stool": [
+    "bleeding in stool",
+    "blood during bowel movement",
+    "blood in stool",
+    "bloody stool",
+    "rectal bleeding",
+    "red stool"
+  ],
+  "blurred_and_distorted_vision": [
+    "blurry vision",
+    "blurred vision",
+    "fuzzy sight",
+    "hazy vision"
+  ],
+  "blurred_vision": [
+    "blurred vision",
+    "fuzzy vision",
+    "unclear sight",
+    "vision problems"
+  ],
+  "breathlessness": [
+    "breathlessness",
+    "breathing difficulty",
+    "can't catch breath",
+    "can't breathe",
+    "can't take a deep breath",
+    "difficulty breathing",
+    "hard to breathe",
+    "shortness of breath"
+  ],
+  "brittle_nails": [
+    "brittle nails",
+    "chipped nails",
+    "cracked nails",
+    "delicate nails",
+    "fragile nails",
+    "nails breaking easily",
+    "weak nails"
+  ],
+  "burning_micturition": [
+    "burning micturition",
+    "burning sensation while urinating",
+    "burning urination",
+    "discomfort during urination",
+    "urination with a burning sensation",
+    "painful peeing",
+    "painful urination"
+  ],
+  "chest_pain": [
+    "chest ache",
+    "chest pain",
+    "chest discomfort",
+    "pain in chest",
+    "tightness in chest"
+  ],
+  "chills": [
+    "chills",
+    "cold sweats",
+    "feeling cold",
+    "feeling chilly",
+    "feeling shivery",
+    "shivering",
+    "cold sensation",
+    "goosebumps",
+    "rigors",
+    "feeling cold"
+  ],
+  "cold_hands_and_feets": [
+    "chilly hands and feet",
+    "cold extremities",
+    "poor circulation"
+  ],
+  "coma": [
+    "coma",
+    "unconscious",
+    "non-responsive",
+    "deep sleep state",
+    "prolonged unconsciousness",
+    "unawakened"
+  ],
+  "confusion": [
+    "confusion",
+    "disorientation",
+    "mental fog",
+    "trouble thinking clearly"
+  ],
+  "congestion": [
+    "nasal congestion",
+    "congestion",
+    "blocked nose",
+    "stuffy nose",
+    "nasal congestion",
+    "sinus blockage",
+    "mucus buildup"
+  ],
+  "constipation": [
+    "constipation",
+    "difficulty passing stool",
+    "hard stools",
+    "infrequent bowel movements"
+  ],
+  "continuous_feel_of_urine": [
+    "continuous feel of urine",
+    "constant urge to urinate",
+    "feeling of incomplete urination",
+    "frequent urination sensation"
+  ],
+  "continuous_sneezing": [
+    "constant sneezing",
+    "continuous sneezing",
+    "frequent sneezing",
+    "repeated sneezing"
+  ],
+  "cough": [
+    "chronic cough",
+    "cough",
+    "coughing",
+    "coughing fits",
+    "dry cough",
+    "persistent cough"
+  ],
+  "cramps": [
+    "cramps",
+    "abdominal cramps",
+    "cramping sensation",
+    "stomach cramps"
+  ],
+  "dark_urine": [
+    "brownish urine",
+    "concentrated urine",
+    "dark pee",
+    "dark urine",
+    "dark yellow urine",
+    "deep yellow urine"
+  ],
+  "decreased_appetite": [
+    "decreased appetite",
+    "loss of appetite",
+    "not feeling hungry",
+    "reduced hunger"
+  ],
+  "depression": [
+    "depression",
+    "feeling down",
+    "loss of interest",
+    "persistent sadness"
+  ],
+  "diarrhoea": [
+    "diarrhea",
+    "diarrhoea",
+    "frequent bowel movements",
+    "loose motion",
+    "loose stools",
+    "runny stools"
+  ],
+  "difficulty_speaking": [
+    "difficulty speaking",
+    "difficulty in speech",
+    "difficulty talking",
+    "speech problems",
+    "slurred speech",
+    "speech difficulties",
+    "trouble talking"
+  ],
+  "dischromic_patches": [
+    "dischromic patches",
+    "skin discoloration",
+    "uneven skin tone",
+    "pigmentation",
+    "dark patches",
+    "blotchy skin"
+  ],
+  "distention_of_abdomen": [
+    "abdominal bloating",
+    "expanded abdomen",
+    "swollen belly"
+  ],
+  "dizziness": [
+    "dizziness",
+    "dizzy",
+    "feeling dizzy",
+    "lightheaded",
+    "feeling faint",
+    "lightheadedness",
+    "vertigo"
+  ],
+  "dry_skin": [
+    "dry skin",
+    "dryness of skin",
+    "flaky skin",
+    "rough skin",
+    "skin dryness"
+  ],
+  "drying_and_tingling_lips": [
+    "dry lips",
+    "dryness of lips",
+    "chapped lips",
+    "dry lips",
+    "tingling lips"
+  ],
+  "enlarged_thyroid": [
+    "enlarged thyroid gland",
+    "goiter",
+    "thyroid enlargement",
+    "enlarged thyroid",
+    "thyroid swelling",
+    "neck swelling",
+    "goiter",
+    "lump in neck",
+    "thyroid gland enlargement"
+  ],
+  "extra_marital_contacts": [
+    "unprotected sex",
+    "multiple partners",
+    "sexual activity outside marriage",
+    "infidelity",
+    "risky sexual behavior"
+  ],
+  "excessive_sleepiness": [
+    "excessive sleepiness",
+    "always tired",
+    "hypersomnia",
+    "sleeping too much"
+  ],
+  "family_history": [
+    "genetic history",
+    "hereditary condition",
+    "runs in family",
+    "genetic background",
+    "inherited disorder"
+  ],
+  "fatigue": [
+    "fatigue",
+    "exhaustion",
+    "fatigued",
+    "feeling drained",
+    "lack of energy",
+    "tired",
+    "tiredness"
+  ],
+  "fluid_overload": [
+    "fluid retention",
+    "fluid overload",
+    "water retention",
+    "swelling due to fluid",
+    "edema",
+    "fluid retention",
+    "bloating from fluid"
+  ],
+  "foul_smell_of_urine": [
+    "foul smell of urine",
+    "bad odor in urine",
+    "smelly urine",
+    "strong urine smell"
+  ],
+  "frequent_urination": [
+    "frequent urination",
+    "need to urinate often",
+    "urinating frequently",
+    "increased urination",
+    "peeing often",
+    "urinating frequently"
+  ],
+  "hair_loss": [
+    "alopecia",
+    "baldness",
+    "hair loss",
+    "bald patches",
+    "hair thinning",
+    "losing hair"
+  ],
+  "hair_thinning": [
+    "balding",
+    "hair thinning",
+    "hair loss",
+    "receding hairline",
+    "thin hair"
+  ],
+  "high_fever": [
+    "elevated body temperature",
+    "fever",
+    "feverish",
+    "high fever",
+    "high temperature",
+    "pyrexia"
+  ],
+  "hip_joint_pain": [
+    "",
+    "hip discomfort",
+    "hip pain",
+    "pain in hip joint"
+  ],
+  "increased_appetite": [
+    "constant hunger",
+    "excessive hunger",
+    "never feeling full"
+  ],
+  "increased_thirst": [
+    "excessive thirst",
+    "always thirsty",
+    "polydipsia",
+    "constant need for water",
+    "drinking too much water"
+  ],
+  "indigestion": [
+    "dyspepsia",
+    "stomach discomfort",
+    "upset stomach"
+  ],
+  "inflammatory_nails": [
+    "nail inflammation",
+    "red nail beds",
+    "swollen nail folds"
+  ],
+  "insomnia": [
+    "difficulty sleeping",
+    "sleeplessness",
+    "trouble falling asleep"
+  ],
+  "internal_itching": [
+    "deep itch",
+    "itch under skin",
+    "internal irritation",
+    "body itching",
+    "unreachable itch"
+  ],
+  "irregular_sugar_level": [
+    "unstable blood sugar",
+    "high or low glucose",
+    "sugar spikes",
+    "glucose imbalance",
+    "uncontrolled sugar levels"
+  ],
+  "irritability": [
+    "easily annoyed",
+    "mood swings",
+    "short temper"
+  ],
+  "irritation_in_anus": [
+    "anal itching",
+    "itchy anus",
+    "rectal irritation"
+  ],
+  "itching": [
+    "itching",
+    "itching sensation",
+    "itchy feeling",
+    "itchy skin",
+    "pruritus",
+    "skin itch",
+    "skin itching"
+  ],
+  "joint_pain": [
+    "aching joints",
+    "arthralgia",
+    "joint discomfort",
+    "joint pain",
+    "joint stiffness",
+    "painful joints",
+    "sore joints"
+  ],
+  "knee_pain": [
+    "aching knees",
+    "knee discomfort",
+    "painful knees"
+  ],
+  "lack_of_concentration": [
+    "difficulty focusing",
+    "easily distracted",
+    "poor focus",
+    "mental fog",
+    "trouble concentrating"
+  ],
+  "lethargy": [
+    "tiredness",
+    "fatigue",
+    "low energy",
+    "sluggishness",
+    "lack of motivation"
+  ],
+  "loss_of_appetite": [
+    "decreased appetite",
+    "not hungry",
+    "poor appetite"
+  ],
+  "malaise": [
+    "general discomfort",
+    "feeling unwell",
+    "uneasy feeling",
+    "body weakness",
+    "low vitality"
+  ],
+  "mild_fever": [
+    "low-grade fever",
+    "slight fever",
+    "temperature increase",
+    "warm feeling",
+    "mild fever"
+  ],
+  "mood_swings": [
+    "emotional changes",
+    "frequent mood changes",
+    "sudden mood shifts",
+    "unstable mood",
+    "emotional ups and downs"
+  ],
+  "movement_stiffness": [
+    "difficulty moving",
+    "rigid joints",
+    "stiff movements"
+  ],
+  "mucoid_sputum": [
+    "mucus in cough",
+    "thick phlegm",
+    "sticky sputum",
+    "cough with mucus",
+    "gel-like sputum"
+  ],
+  "muscle_pain": [
+    "body pain",
+    "muscle ache",
+    "muscle aches",
+    "muscle cramps",
+    "muscle discomfort",
+    "muscle pain",
+    "muscle soreness",
+    "muscles pain",
+    "myalgia",
+    "sore muscles"    
+  ],
+  "muscle_wasting": [
+    "muscle atrophy",
+    "muscle loss",
+    "shrinking muscles"
+  ],
+  "nausea": [
+    "feeling sick",
+    "nauseous",
+    "queasiness",
+    "queasy",
+    "urge to vomit"
+  ],
+  "neck_pain": [
+    "neck discomfort",
+    "neck stiffness",
+    "pain in neck",
+    "painful neck",
+    "stiff neck"
+  ],
+  "nodal_skin_eruptions": [
+    "skin nodules",
+    "lumps on skin",
+    "bumpy skin rash",
+    "nodular rash",
+    "raised skin lesions"
+  ],
+  "numbness": [
+    "loss of sensation",
+    "pins and needles",
+    "tingling"
+  ],
+  "obesity": [
+    "overweight",
+    "excess body fat",
+    "very fat",
+    "high BMI",
+    "weight gain"
+  ],
+  "pain_during_bowel_movements": [
+    "discomfort while passing stool",
+    "discomfort while pooping",
+    "painful defecation",
+    "straining during bowel movements"
+  ],
+  "pain_in_anal_region": [
+    "anal discomfort",
+    "anal pain",
+    "discomfort in anus",
+    "painful anus",
+    "rectal pain"
+  ],
+  "painful_walking": [
+    "discomfort during walking",
+    "limping due to pain",
+    "pain while walking"
+  ],
+  "palpitations": [
+    "heart racing",
+    "irregular heartbeat",
+    "rapid heartbeat"
+  ],
+  "passage_of_gases": [
+    "farting",
+    "flatulence",
+    "gas release",
+    "intestinal gas",
+    "releasing air"
+  ],
+  "phlegm": [
+    "thick mucus",
+    "cough mucus",
+    "sputum",
+    "chest congestion",
+    "mucous cough"
+  ],
+  "polyuria": [
+    "excessive urination",
+    "frequent urination",
+    "high urine output"
+  ],
+  "prominent_veins_on_calf": [
+    "bulging calf veins",
+    "varicose veins",
+    "visible leg veins"
+  ],
+  "puffy_face_and_eyes": [
+    "facial swelling",
+    "puffy eyes",
+    "swollen face"
+  ],
+  "pus_filled_pimples": [
+    "acne pustules",
+    "infected pimples",
+    "whiteheads"
+  ],
+  "receiving_blood_transfusion": [
+    "blood transfer",
+    "transfusion",
+    "got blood donation",
+    "received blood",
+    "blood replacement"
+  ],
+  "receiving_unsterile_injections": [
+    "dirty injections",
+    "non-sterile injection",
+    "unsafe needle use",
+    "used needle",
+    "unhygienic injection"
+  ],
+  "red_sore_around_nose": [
+    "nose irritation",
+    "red skin near nose",
+    "sore nose skin",
+    "inflamed nose area",
+    "skin rash on nose"
+  ],
+  "red_spots_over_body": [
+    "skin rash",
+    "body spots",
+    "red marks",
+    "rash on body",
+    "body blotches"
+  ],
+  "restlessness": [
+    "anxiety",
+    "can’t sit still",
+    "fidgety",
+    "uneasy",
+    "mental agitation"
+  ],
+  "rusty_sputum": [
+    "brown phlegm",
+    "blood-tinged mucus",
+    "discolored mucus",
+    "rust-colored sputum",
+    "reddish cough"
+  ],
+  "runny_nose": [
+    "nasal discharge",
+    "watery nose",
+    "nose dripping",
+    "leaky nose",
+    "fluid from nose"
+  ],
+  "scurring": [
+    "dandruff",
+    "scalp flaking",
+    "scalp scales"
+  ],
+  "shortness_of_breath": [
+    "breathlessness",
+    "can't catch breath",
+    "difficulty breathing"
+  ],
+  "silver_like_dusting": [
+    "psoriatic scales",
+    "silvery scales",
+    "silver skin patches"
+  ],
+  "sinus_pressure": [
+    "sinus pain",
+    "pressure in forehead",
+    "tightness in sinuses",
+    "face pressure",
+    "nasal pressure"
+  ],
+  "skin_peeling": [
+    "flaky skin",
+    "shedding skin",
+    "skin coming off"
+  ],
+  "skin_rash": [
+    "itchy skin",
+    "red rash",
+    "skin irritation"
+  ],
+  "slurred_speech": [
+    "difficulty speaking",
+    "trouble talking",
+    "unclear speech"
+  ],
+  "small_dents_in_nails": [
+    "nail pitting",
+    "pitted nails",
+    "tiny depressions in nails"
+  ],
+  "spinning_movements": [
+    "vertigo",
+    "dizziness",
+    "feeling like room is spinning",
+    "loss of balance",
+    "whirling sensation"
+  ],
+  "spotting_urination": [
+    "blood spots in urine",
+    "spotting during urination",
+    "urinary spotting"
+  ],
+  "stiff_neck": [
+    "neck tightness",
+    "difficulty moving neck",
+    "sore neck",
+    "neck pain",
+    "neck stiffness"
+  ],
+  "stomach_bleeding": [
+    "bleeding ulcers",
+    "blood in vomit",
+    "gastrointestinal bleeding"
+  ],
+  "sunken_eyes": [
+    "hollow eyes",
+    "dark circles",
+    "deep eyes",
+    "eyes look tired",
+    "eye socket depression"
+  ],
+  "sweating": [
+    "excess sweat",
+    "perspiration",
+    "sweaty",
+    "body sweating",
+    "profuse sweating"
+  ],
+  "swollen_legs": [
+    "leg swelling",
+    "puffy legs",
+    "fluid in legs",
+    "bloated legs",
+    "inflated legs"
+  ],
+  "swollen_blood_vessels": [
+    "visible veins",
+    "inflamed veins",
+    "bulging blood vessels",
+    "vein swelling",
+    "vascular swelling"
+  ],
+  "swelling_joints": [
+    "joint inflammation",
+    "joint swelling",
+    "puffy joints",
+    "swelling joints",
+    "swelling of joints",
+    "swollen joints"
+  ],
+  "swelling_of_stomach": [
+    "abdominal bloating",
+    "distended abdomen",
+    "swollen belly"
+  ],
+  "swollen_extremeties": [
+    "edema",
+    "puffy hands",
+    "swollen feet"
+  ],
+  "throat_irritation": [
+    "itchy throat",
+    "scratchy throat",
+    "sore throat",
+    "tickling in throat",
+    "dry throat",
+    "raw throat feeling",
+    "irritated throat",
+    "throat issues"
+  ],
+  "toxic_look_(typhos)": [
+    "serious illness look",
+    "pale and weak appearance",
+    "very sick looking",
+    "toxic appearance",
+    "ill health sign"
+  ],
+  "ulcers_on_tongue": [
+    "tongue sores",
+    "painful spots on tongue",
+    "mouth ulcers",
+    "tongue blisters",
+    "canker sores"
+  ],
+  "unsteadiness": [
+    "difficulty walking",
+    "feeling unsteady",
+    "loss of balance"
+  ],
+  "visual_disturbances": [
+    "blurred vision",
+    "double vision",
+    "seeing spots",
+    "vision problems",
+    "visual problems"
+  ],
+  "vomiting": [
+    "emesis",
+    "puking",
+    "throwing up",
+    "vomiting",
+    "vomiting sensation"
+  ],
+  "watering_from_eyes": [
+    "eye tearing",
+    "teary eyes",
+    "excess tears",
+    "eyes leaking",
+    "watery eyes"
+  ],
+  "weakness_of_one_body_side": [
+    "hemiparesis",
+    "one-sided weakness",
+    "left/right side weakness",
+    "partial paralysis",
+    "body imbalance",
+    "loss of strength on one side"
+  ],
+  "weakness_in_limbs": [
+    "limb weakness",
+    "loss of strength",
+    "weak arms and legs"
+  ],
+  "weight_gain": [
+    "gaining weight",
+    "unintentional weight gain",
+    "weight increase"
+  ],
+  "weight_loss": [
+    "losing weight",
+    "unintentional weight loss",
+    "weight reduction"
+  ],
+  "yellow_crust_ooze": [
+    "yellow discharge",
+    "crusty sore",
+    "oozing wound",
+    "infected scab",
+    "yellow pus"
+  ],
+  "yellow_urine": [
+    "bright yellow urine",
+    "colored urine",
+    "yellow pee",
+    "yellow urine",
+    "yellowish pee"
+  ],
+  "yellowing_of_eyes": [
+    "jaundiced eyes",
+    "scleral icterus",
+    "yellow eyes"
+  ],
+  "yellowish_skin": [
+    "jaundiced skin",
+    "skin discoloration",
+    "yellow skin"
+  ]
+}

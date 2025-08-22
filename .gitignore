@@ -1,0 +1,21 @@
+# Virtual environment
+venv/
+ENV/
+.venv/
+
+# Python cache and compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Logs and system files
+*.log
+.DS_Store
+Thumbs.db
+
+# Node / frontend cache
+node_modules/
+dist/
+build/
+

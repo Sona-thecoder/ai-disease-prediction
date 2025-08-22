@@ -1,0 +1,12 @@
+flask
+flask-cors
+gunicorn
+pandas
+numpy
+scipy
+scikit-learn
+spacy
+fuzzywuzzy
+python-Levenshtein
+joblib
+requests

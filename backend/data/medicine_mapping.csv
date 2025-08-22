@@ -1,0 +1,13 @@
+Disease,Medicines
+Common Cold,"Paracetamol, Antihistamines"
+Flu,"Oseltamivir, Paracetamol"
+COVID-19,"Remdesivir, Dexamethasone, Oxygen Therapy"
+Allergy,"Cetirizine, Loratadine"
+Pneumonia,"Azithromycin, Amoxicillin, Ceftriaxone"
+Asthma,"Albuterol, Budesonide"
+Diabetes,"Metformin, Insulin"
+Heart Disease,"Aspirin, Statins"
+Hypertension,"Amlodipine, Losartan"
+Tuberculosis,"Rifampin, Isoniazid, Pyrazinamide"
+Migraine,"Ibuprofen, Sumatriptan"
+Bronchitis,"Dextromethorphan, Guaifenesin"

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AI Disease Predictor</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>AI-Powered Disease Prediction</h1>
+    <textarea id="symptomInput" placeholder="Describe your symptoms..."></textarea>
+    <button onclick="predictDisease()">Predict</button>
+
+    <div id="resultPanel" class="panel">
+      <h2>Prediction Result</h2>
+      <p><strong>Disease:</strong> <span id="prediction"></span></p>
+      <p><strong>Severity:</strong> <span id="severity"></span></p>
+      <p><strong>Medicines:</strong> <span id="medicines"></span></p>
+      <p><strong>Precautions:</strong> <span id="precautions"></span></p>
+      <p><strong>Message:</strong> <span id="message"></span></p>
+    </div>
+
+    
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
